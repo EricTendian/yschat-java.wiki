@@ -1,5 +1,3 @@
-# Changes from Google Code
-
 Here's a list of commit messages from when this project was on Google Code.
 
 ---
